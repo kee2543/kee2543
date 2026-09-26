@@ -6,13 +6,6 @@ I build backends that scale, APIs that perform, and systems designed to survive 
 
 I enjoy building backend systems, solving problems, and learning how systems work at scale.
 
-### 🚀 What I'm up to
-
-- 🔭 Working as an **Application Developer at TCS**, working on GE Vernova's Outage Management System
-- 🌱 Currently learning **System Design & Backend Engineering**
-- 🛠️ Building projects around **microservices, REST APIs, real-time systems & distributed systems**
-- 💡 Interested in **Backend Engineering, FinTech & Product-based companies**
-
 ### 🛠️ Tech Stack
 
 **Languages**  
@@ -41,29 +34,6 @@ I enjoy building backend systems, solving problems, and learning how systems wor
 - 🔍 Interested in scalable backend architecture
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/keerthana2543v?theme=dark)
-
-### 🔨 Projects
-
-#### 💳 PaySecure — Payment Gateway
-
-A Dockerized microservices-based payment gateway built with Node.js and Express.
-
-- Razorpay integration
-- JWT authentication
-- HMAC signature verification
-- API rate limiting
-- Load tested with **500+ concurrent requests**
-- Achieved **sub-200ms response times**
-
-#### 🎟️ QueueX — Real-Time Queue Management
-
-A real-time virtual queue management system built using Node.js, React and Socket.IO.
-
-- Supports **1,000+ concurrent users**
-- Achieved **sub-100ms live updates**
-- Built a custom chaos proxy for resilience testing
-- Achieved **99.99% uptime** during fault-injection testing
-- Added Jest tests for reconnection and queue recovery
 
 ### 📫 Let's Connect
 
